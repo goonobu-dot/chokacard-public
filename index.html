@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>釣果カード | Choka Card</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1c1c1e;
+    --muted: #6b6b70;
+    --accent: #1a2f4a;
+    --accent-soft: #eef2f7;
+    --border: #e2e6ea;
+    --link: #24466e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101318;
+      --text: #eceef1;
+      --muted: #a3a9b3;
+      --accent: #6f9bce;
+      --accent-soft: #1a2331;
+      --border: #2a2f3a;
+      --link: #8fb8e6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+    line-height: 1.85;
+    color: var(--text);
+    background: var(--bg);
+  }
+  header { text-align: center; padding: 24px 0 8px; }
+  .logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    border-radius: 20px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  h1 {
+    color: var(--accent);
+    font-size: 1.9em;
+    margin: 0 0 4px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+    padding-bottom: 8px;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 1.05em;
+    margin: 20px 0 4px;
+  }
+  .tagline.en {
+    font-size: 0.95em;
+  }
+  nav.links {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+  nav.links a {
+    display: inline-block;
+    min-width: 240px;
+    text-align: center;
+    padding: 14px 28px;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid var(--border);
+  }
+  nav.links a:hover { text-decoration: underline; }
+  section.about {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  section.about h2 {
+    color: var(--accent);
+    font-size: 1.1em;
+    margin-bottom: 0.4em;
+  }
+  section.about p { color: var(--text); }
+  section.about .en { color: var(--muted); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-mark">🎣</div>
+  <h1>釣果カード</h1>
+  <p class="tagline">釣った魚を、ワンタップで自慢できる釣果記録アプリ</p>
+  <p class="tagline en">Choka Card — Log your catch and share it with a single tap.</p>
+</header>
+
+<section class="about">
+  <h2>アプリについて</h2>
+  <p>「釣果カード」は、釣った魚の記録をかんたんに残し、見栄えのする釣果カードとしてワンタップで共有できるiOSアプリです。魚種・サイズ・写真・メモ・マイ仕掛けを記録し、あなたの釣果を自慢の一枚に。</p>
+  <h2 class="en">About</h2>
+  <p class="en">Choka Card is an iOS app for logging your fishing catches and turning them into a stylish, shareable card with a single tap. Record species, size, photos, notes, and your favorite rigs — then share your best catch in style.</p>
+</section>
+
+<nav class="links">
+  <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
+  <a href="support.html">サポート / Support</a>
+</nav>
+
+<footer>釣果カード / Choka Card</footer>
+</body>
+</html>
