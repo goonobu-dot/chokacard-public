@@ -80,7 +80,7 @@
 <body>
 
 <h1>サポート / Support — 釣果カード（Choka Card）</h1>
-<p class="updated">最終更新日：2026年7月4日 / Last updated: July 4, 2026</p>
+<p class="updated">最終更新日：2026年12月13日 / Last updated: December 13, 2026</p>
 
 <hr>
 
@@ -100,12 +100,12 @@
 
 <div class="qa">
   <p class="q">Q. 位置情報は外部に送信されますか？</p>
-  <p class="a">A. 送信されません。位置情報は写真のExif（撮影情報）から読み取り、端末内にのみ保存します。カードに位置を載せるかどうかは共有のたびにご自身で選択でき、初期設定は「載せない」です。</p>
+  <p class="a">A. 記録を保存すると、天気を調べるために、写真の撮影位置（ない場合は、アプリで設定している都道府県の代表地点）をAppleの天気サービス（WeatherKit）へ送ります。開発者は受け取りません。オフラインでは取得しません。共有で「ピン付き」を選ぶと、地図の画像を作るためにAppleの地図（MapKit）を使い、地図の画像とGoogleマップのリンクが共有先に伝わります。カードに位置を載せるかどうかは共有のたびにご自身で選択でき、初期設定は「載せない」です。</p>
 </div>
 
 <div class="qa">
   <p class="q">Q. 記録したデータはどこに保存されますか？</p>
-  <p class="a">A. すべて端末内にローカル保存されます。本アプリはネットワーク通信を行いません。</p>
+  <p class="a">A. 端末内に保存されます。Proの「iCloud同期」をオンにした場合は、ご自身のiCloudにも保存されます。開発者のサーバーへは送信しません。天気の取得などではAppleと通信します。</p>
 </div>
 
 <div class="qa">
@@ -115,12 +115,12 @@
 
 <div class="qa">
   <p class="q">Q. 機種変更した場合、記録は引き継がれますか？</p>
-  <p class="a">A. 現バージョンでは記録は端末内保存のみのため、機種変更前に写真・データのバックアップ（Pro機能のCSV・写真エクスポート）を行うことを推奨します。iCloud同期は今後のアップデートで対応予定です。</p>
+  <p class="a">A. 「設定」の「バックアップを書き出す」（無料）で記録とマイ仕掛けを1つのファイルに書き出し、新しい端末で「バックアップを読み込む」を使って読み込んでください。ファイルには写真と撮影位置が含まれます。ProのiCloud同期（初期設定はオフ）を使うこともできます。</p>
 </div>
 
 <div class="qa">
   <p class="q">Q. データを削除したい場合は？</p>
-  <p class="a">A. アプリ内の各記録・仕掛けを個別に削除するか、アプリ自体をアンインストールすることで、端末内のデータは消去されます。</p>
+  <p class="a">A. アプリ内の各記録・仕掛けを個別に削除するか、アプリ自体をアンインストールすることで、端末内のデータは消去されます。iCloud同期を使った場合は、iCloudに保存されたデータが残ることがあります。</p>
 </div>
 
 <h3>プライバシーポリシー</h3>
@@ -144,12 +144,12 @@
 
 <div class="qa">
   <p class="q">Q. Is location data sent anywhere?</p>
-  <p class="a">A. No. Location data is read from a photo's Exif metadata and stored only on your device. You choose whether to include location on a card each time you share (default: none).</p>
+  <p class="a">A. Yes, to Apple. When you save a record, the App sends the photo’s location (or, if there is none, a representative point of the prefecture set in the App) to Apple’s weather service (WeatherKit) to look up the weather. The developer does not receive it. No weather is retrieved while offline. If you choose “Pin” when sharing, Apple’s map (MapKit) is used to create a map image, and the image and a Google Maps link go to the destination you choose. You choose whether to include location on a card each time you share (default: none).</p>
 </div>
 
 <div class="qa">
   <p class="q">Q. Where is my data stored?</p>
-  <p class="a">A. Entirely on your device. The App performs no network communication.</p>
+  <p class="a">A. On your device, and also in your own iCloud if you turn on iCloud sync (Pro). Nothing is sent to the developer’s servers. The App communicates with Apple, for example to retrieve the weather.</p>
 </div>
 
 <div class="qa">
@@ -159,12 +159,12 @@
 
 <div class="qa">
   <p class="q">Q. Will my records carry over if I get a new device?</p>
-  <p class="a">A. In the current version, records are stored locally on-device only, so we recommend backing up your data (via the Pro CSV/photo export feature) before switching devices. iCloud sync is planned for a future update.</p>
+  <p class="a">A. Export a backup from Settings (free) to save your records and rigs to a single file, then import it on your new device. The file contains your photos and photo locations. You can also use iCloud sync (Pro, off by default).</p>
 </div>
 
 <div class="qa">
   <p class="q">Q. How do I delete my data?</p>
-  <p class="a">A. Delete individual records/rigs within the App, or uninstall the App to remove all data stored on your device.</p>
+  <p class="a">A. Delete individual records/rigs within the App, or uninstall the App to remove all data stored on your device. If you have used iCloud sync, data in your iCloud may remain.</p>
 </div>
 
 <h3>Privacy Policy</h3>
